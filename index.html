@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education Hub - Professional Landing Page</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">EduHub</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with CTA -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <h1 class="display-4">Unlock Your Potential with EduHub</h1>
+            <p class="lead">Quality education for everyone, everywhere.</p>
+            <a href="#cta" class="btn cta-btn btn-lg">Enroll Now <i class="fas fa-book"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section (Additional) -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About EduHub</h2>
+            <p>We provide online courses designed by experts to help you learn new skills.</p>
+        </div>
+    </section>
+
+    <!-- Services/Products Showcase (Courses) -->
+    <section id="courses" class="courses-section py-5">
+        <div class="container">
+            <h2 class="section-title">Our Courses</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="course-card text-center">
+                        <img src="https://source.unsplash.com/random/300x200/?programming" class="card-img-top" alt="Programming">
+                        <h5>Programming Basics</h5>
+                        <p>Learn coding from scratch.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="course-card text-center">
+                        <img src="https://source.unsplash.com/random/300x200/?design" class="card-img-top" alt="Design">
+                        <h5>Graphic Design</h5>
+                        <p>Master design tools.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="course-card text-center">
+                        <img src="https://source.unsplash.com/random/300x200/?business" class="card-img-top" alt="Business">
+                        <h5>Business Management</h5>
+                        <p>Strategies for success.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing or Special Offers -->
+    <section id="pricing" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Pricing Plans</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="pricing-card card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Free</h5>
+                            <h2>$0/mo</h2>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check"></i> Basic Courses</li>
+                                <li><i class="fas fa-check"></i> Community Access</li>
+                            </ul>
+                            <a href="#" class="btn btn-success">Sign Up</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="pricing-card card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Premium</h5>
+                            <h2>$19/mo</h2>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check"></i> All Courses</li>
+                                <li><i class="fas fa-check"></i> Certificates</li>
+                            </ul>
+                            <a href="#" class="btn btn-success">Sign Up</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="pricing-card card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Pro</h5>
+                            <h2>$49/mo</h2>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check"></i> Personalized Coaching</li>
+                                <li><i class="fas fa-check"></i> Advanced Resources</li>
+                            </ul>
+                            <a href="#" class="btn btn-success">Sign Up</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team/Features Section -->
+    <section id="features" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Key Features</h2>
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-laptop feature-icon"></i>
+                    <h5>Online Access</h5>
+                    <p>Learn anytime, anywhere.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-certificate feature-icon"></i>
+                    <h5>Certifications</h5>
+                    <p>Get certified upon completion.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-users feature-icon"></i>
+                    <h5>Community</h5>
+                    <p>Join a vibrant learning community.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call-to-Action Section -->
+    <section id="cta" class="cta-section">
+        <div class="container">
+            <h2>Start Learning Today</h2>
+            <p>Join thousands of learners on EduHub.</p>
+            <a href="#contact" class="btn btn-light btn-lg">Get in Touch <i class="fas fa-envelope"></i></a>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" placeholder="Your Name">
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="Your Email">
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" rows="5" placeholder="Your Message"></textarea>
+                </div>
+                <button type="submit" class="btn btn-success">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2025 EduHub. All rights reserved.</p>
+            <div>
+                <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
